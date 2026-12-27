@@ -10,7 +10,7 @@ Most open-source Dreamer repositories target Atari or pixel-based DMC tasks, bun
 - **Minimal & plug-and-play (2 files total):**
   - [`model.py`](model.py) — Complete Dreamer algorithm (`Encoder`, `Decoder`, `RSSM`, `RewardPredictor`, `ContinuePredictor`, `ActorCritic`, `Dreamer`).
   - [`train.py`](train.py) — Unified environment wrapper (Gymnasium + DeepMind Control Suite), `SequenceReplayBuffer` with `is_first` boundary resets, training loop, and evaluation.
-- **Well-commented for readability:** Detailed inline comments covering tensor shapes, ELBO / KL balancing + free nats, $\lambda$-returns, imagination dynamics backpropagation (continuous) vs. REINFORCE (discrete), and `terminated` vs. `truncated` handling. *(Note: inline code comments are currently written in Chinese.)*
+- **Commented for readability:** Detailed inline comments covering tensor shapes, ELBO / KL balancing + free nats, $\lambda$-returns, imagination dynamics backpropagation (continuous) vs. REINFORCE (discrete), and `terminated` vs. `truncated` handling. *
 
 ### Implemented Highlights
 - Gaussian **RSSM** with DreamerV2 **KL Balancing** ($\alpha = 0.8$) & **Free Nats**
